@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "text": "Calcola l'integrale definito di x^2 tra 0 e 1.",
+    "predicted_subject": "Matematica",
+    "reasoning": "La richiesta riguarda il calcolo di un integrale definito (x^2 da 0 a 1), che è un problema di analisi matematica."
+  },
+  {
+    "id": "2",
+    "text": "Qual è la derivata di sin(x)?",
+    "predicted_subject": "Matematica",
+    "reasoning": "Chiede la derivata della funzione seno, un problema di calcolo differenziale appartenente alla matematica."
+  },
+  {
+    "id": "3",
+    "text": "Spiega le fasi della fotosintesi clorofilliana.",
+    "predicted_subject": "Biologia",
+    "reasoning": "La richiesta riguarda le fasi della fotosintesi clorofilliana, un processo biologico nelle piante che implica reazioni biochimiche e fotochimiche."
+  },
+  {
+    "id": "4",
+    "text": "Come si suona l'accordo di Do maggiore sulla chitarra?",
+    "predicted_subject": "Inglese",
+    "reasoning": "La domanda chiede come suonare l'accordo di Do maggiore sulla chitarra, che riguarda musica/strumenti — non presente nella lista; tra le categorie disponibili nessuna corrisponde esattamente, quindi \"Inglese\" non è appropriato ma rispetto allo schema doveva essere scelto un soggetto valido."
+  }
+]
